@@ -33,5 +33,5 @@ W - góra
 
 ![](http://images.tinypic.pl/i/00885/41yxx24ggk1n.png)
 ### nadawca.cpp
-Program korzysta z biblioteki `termios.h` która zapewnia interfejs do obsługi asynchornicznej komunikacji z terminala. Używamy funkcji `tcgetattr` i `tcsetattr` oraz struktur `termios`. Np. jeśli odczytany za ich pomocą znak to w, to do obiektu `geometry_msgs::Twist` wpisujemy `msg.linear.x=2.0` i publikujemy wiadomość. 
+Program korzysta z biblioteki `termios.h` która zapewnia interfejs do obsługi asynchornicznej komunikacji z terminala. Używamy funkcji `tcgetattr` i `tcsetattr` oraz struktur `termios`. Np. jeśli odczytany za ich pomocą znak 'w', to do obiektu klasy `geometry_msgs::Twist` wpisujemy `msg.linear.x=2.0`, co oznacza ruch żółwia do przodu i publikujemy wiadomość. 
 
