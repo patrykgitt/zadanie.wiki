@@ -13,7 +13,7 @@
 * Użyć roslaunch
 > roslaunch zadanie uruchomienie.launch
 ### Jak działa program?
-Program nadawca publikuje widomości typu cmd_vel
+Program nadawca publikuje wiadomości typu cmd_vel
 `linear: 
   x: 2.0
   y: 0.0
