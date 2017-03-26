@@ -1,1 +1,1 @@
-Witamy w wiki poświęconej zadaniu z laboratorium 1 z Anatomii Robotów 
+Witamy w wiki poświęconej laboratorium z Anatomii Robotów 
