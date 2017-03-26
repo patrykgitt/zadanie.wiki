@@ -13,7 +13,7 @@
 * Użyć roslaunch
 > roslaunch zadanie uruchomienie.launch
 ### Jak działa program?
-Program nadawca publikuje wiadomości typu cmd_vel
+Program nadawca publikuje wiadomości w topicu typu cmd_vel.
 `linear: 
   x: 2.0
   y: 0.0
@@ -23,7 +23,13 @@ angular:
   y: 0.0
   z: 0.0
 ---`
-sim reaguje na taki typ wiadomości i je nasłuchuje.
+Sim nasłuchuje na taki typ wiadomości i odpowiednio na nie reaguje, zmieniając położenie i/lub orientację żółwia.
+
+Sterowanie:
+a - lewo
+s - tył
+d - prawo
+W - góra
 
 ![](http://images.tinypic.pl/i/00885/41yxx24ggk1n.png)
 ### nadawca.cpp
